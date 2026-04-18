@@ -1,0 +1,11 @@
+*.root
+root/
+condorlogs/
+condor/condor.list
+DStar_run3pp/
+DStarWS_run3pp/
+plots/._*
+plots/.fuse_hidden*
+plots/outputKFParticle_*
+plots/DStar_run3pp_merged_*
+._*
