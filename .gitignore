@@ -8,4 +8,5 @@ plots/._*
 plots/.fuse_hidden*
 plots/outputKFParticle_*
 plots/DStar_run3pp_merged_*
+plots/*.pdf
 ._*
